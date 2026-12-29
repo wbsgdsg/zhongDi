@@ -24,3 +24,6 @@ node_modules/
 .idea/
 # Cocos Creator local templates
 .creator/
+
+# WorkBuddy local project data
+.workbuddy-ai/
