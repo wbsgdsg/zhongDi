@@ -1,0 +1,436 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409",
+  "files": [],
+  "subMetas": {
+    "72728": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@72728",
+      "displayName": "",
+      "id": "72728",
+      "name": "Forest3.mesh",
+      "userData": {
+        "gltfIndex": 15,
+        "triangleCount": 3684
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ccf14": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@ccf14",
+      "displayName": "",
+      "id": "ccf14",
+      "name": "SoftShadow.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 28
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f69c7": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@f69c7",
+      "displayName": "",
+      "id": "f69c7",
+      "name": "Haze.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 28
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5f43d": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@5f43d",
+      "displayName": "",
+      "id": "5f43d",
+      "name": "Flowers.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 2436
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "42f90": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@42f90",
+      "displayName": "",
+      "id": "42f90",
+      "name": "Hills.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 3264
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "74dce": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@74dce",
+      "displayName": "",
+      "id": "74dce",
+      "name": "Ground.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 2
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5366e": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@5366e",
+      "displayName": "",
+      "id": "5366e",
+      "name": "CopperPot.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 2664
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9d82": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@f9d82",
+      "displayName": "",
+      "id": "f9d82",
+      "name": "Soup.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 1366
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5ee1f": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@5ee1f",
+      "displayName": "",
+      "id": "5ee1f",
+      "name": "Soil.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 7904
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1b165": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@1b165",
+      "displayName": "",
+      "id": "1b165",
+      "name": "Damp.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 7904
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f3d9a": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@f3d9a",
+      "displayName": "",
+      "id": "f3d9a",
+      "name": "Carrots.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 3258
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9d6c": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@f9d6c",
+      "displayName": "",
+      "id": "f9d6c",
+      "name": "Seedlings.mesh",
+      "userData": {
+        "gltfIndex": 10,
+        "triangleCount": 3456
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2a917": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@2a917",
+      "displayName": "",
+      "id": "2a917",
+      "name": "Dots.mesh",
+      "userData": {
+        "gltfIndex": 11,
+        "triangleCount": 198
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aed71": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@aed71",
+      "displayName": "",
+      "id": "aed71",
+      "name": "Forest0.mesh",
+      "userData": {
+        "gltfIndex": 12,
+        "triangleCount": 3786
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f5289": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@f5289",
+      "displayName": "",
+      "id": "f5289",
+      "name": "Forest1.mesh",
+      "userData": {
+        "gltfIndex": 13,
+        "triangleCount": 2422
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2c2b0": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@2c2b0",
+      "displayName": "",
+      "id": "2c2b0",
+      "name": "Forest2.mesh",
+      "userData": {
+        "gltfIndex": 14,
+        "triangleCount": 3511
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4fba0": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@4fba0",
+      "displayName": "",
+      "id": "4fba0",
+      "name": "Forest4.mesh",
+      "userData": {
+        "gltfIndex": 16,
+        "triangleCount": 4437
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3e718": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@3e718",
+      "displayName": "",
+      "id": "3e718",
+      "name": "Forest5.mesh",
+      "userData": {
+        "gltfIndex": 17,
+        "triangleCount": 2967
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3553a": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@3553a",
+      "displayName": "",
+      "id": "3553a",
+      "name": "Forest6.mesh",
+      "userData": {
+        "gltfIndex": 18,
+        "triangleCount": 2115
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "83d17": {
+      "importer": "gltf-mesh",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@83d17",
+      "displayName": "",
+      "id": "83d17",
+      "name": "Forest7.mesh",
+      "userData": {
+        "gltfIndex": 19,
+        "triangleCount": 3892
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "05342": {
+      "importer": "gltf-scene",
+      "uuid": "6f08b4a6-43ad-4244-b2df-77cbc06aa409@05342",
+      "displayName": "",
+      "id": "05342",
+      "name": "custom.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@ccf14",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@f69c7",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@5f43d",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@42f90",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@74dce",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@5366e",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@f9d82",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@5ee1f",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@1b165",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@f3d9a",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@f9d6c",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@2a917",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@aed71",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@f5289",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@2c2b0",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@72728",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@4fba0",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@3e718",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@3553a",
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@83d17"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "6f08b4a6-43ad-4244-b2df-77cbc06aa409@05342"
+      ]
+    }
+  }
+}
